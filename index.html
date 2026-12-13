@@ -1,0 +1,104 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>화학식으로 읽는 위험물 6개 류</title><style>
+:root{--paper:#f8f4e9;--ink:#242832;--navy:#15283d;--line:#d5cbbc;--accent:#174c78;--good:#23563a;--bad:#8a302f;--muted:#5b5b60;--rule:#634781;--scale:18px;--lh:1.82;--serif:"Noto Serif KR","Batang",serif;--sans:Pretendard,"Malgun Gothic",sans-serif;--read:var(--serif)}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:var(--scale)/var(--lh) var(--read)}body[data-light=white]{--paper:#fff}body[data-light=dim]{--paper:#e8e0cd}button,select,input{font:inherit;color:inherit;border:1px solid var(--line);border-radius:3px;background:var(--paper);padding:.4rem .6rem}button{cursor:pointer}a{color:var(--accent)}a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:3px}.mast{background:var(--navy);color:#fff;padding:1.35rem max(6vw,18px);display:flex;align-items:center;justify-content:space-between;gap:1rem}.mast h1{font:700 clamp(24px,4vw,36px)/1.3 var(--serif);margin:0}.mast button{color:#fff;border-color:#a1b6c6;background:none}nav{display:flex;gap:1rem;overflow:auto;white-space:nowrap;max-width:1120px;margin:auto;padding:.6rem 1rem;border-bottom:1px solid var(--line)}nav button{border:none;background:none;font-family:var(--sans);padding:.15rem .5rem}nav button[aria-current=page]{color:var(--accent);border-bottom:3px solid var(--accent);font-weight:bold}main{max-width:840px;margin:auto;padding:1.5rem 1rem 4rem}h2,h3{color:var(--navy);line-height:1.35}h2{font-size:1.65em}h3{font-size:1.2em}p{margin:.55em 0}.meta,small,legend,.tools,nav,.mast button{font-family:var(--sans)}.meta,small{color:var(--muted);font-size:.8em}.rule{color:var(--rule)}.tools{display:flex;gap:.5rem;flex-wrap:wrap}.tools input{max-width:100%;flex:1}.question{font:500 1.06em/1.75 var(--sans);margin:1.2rem 0}.opts{padding:0;list-style:none}.opts li button{width:100%;text-align:left;margin:.18rem 0;padding:.55rem .75rem}.opts button[aria-pressed=true]{border:2px solid var(--accent)}.feedback{border-left:4px solid var(--accent);padding:.6rem .9rem;margin:1rem 0}.ok{color:var(--good)}.wrong{color:var(--bad)}.diagram{margin:1.1rem 0;background:#e8edf1;border-left:4px solid var(--accent);padding:.65rem .9rem}.diagram ol{display:flex;gap:1.7rem;flex-wrap:wrap;margin:.3em 0;padding-left:1.35em}.diagram li{padding-right:.2rem}.memory{background:#fff1c2;padding:.45rem .7rem}.entry{border-bottom:1px solid var(--line);padding:.6rem 0}.entry button{text-align:left;width:100%;border:0;background:transparent}.source{font-size:.86em}.elapsed{font-variant-numeric:tabular-nums}.controls{margin-top:1.35rem;border-top:1px solid var(--line);padding-top:.8rem}.line{white-space:pre-line}fieldset{border:1px solid var(--line)}dialog{max-width:min(96vw,580px);background:var(--paper);color:var(--ink);border:1px solid var(--line)}dialog label{display:block;margin:.45rem}::backdrop{background:#1119}@media print{nav,.tools,.controls,.mast button{display:none}}
+.pair-grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin:1.35rem 0}.pair-item{margin:0;border-top:1px solid var(--line);padding:.65rem 0}.pair-item svg{width:100%;height:auto;display:block;background:#edf2f3;color:var(--navy)}.pair-item h3{margin:.5rem 0}.pair-item p{font-size:.9em}.rank{padding:0;list-style:none}.rank button{display:flex;width:100%;gap:.7rem;align-items:baseline;justify-content:space-between;text-align:left;background:none;border:0;border-bottom:1px solid var(--line);padding:.75rem .25rem;border-radius:0}.count{white-space:nowrap;color:var(--accent);font-family:var(--sans);font-size:.85em}@media(max-width:420px){.pair-grid{gap:.65rem}}.chapter-figure{margin:1rem 0}.chapter-figure svg{display:block;width:min(100%,510px);height:auto;background:#ebf1f1}.chapter-figure figcaption{padding:.4em 0;color:var(--accent)}.flow-read{padding:0;list-style:none;counter-reset:stage}.flow-read>li{padding:.85rem 0;border-top:1px solid var(--line);counter-increment:stage}.flow-read h3{margin:0 0 .3rem}.flow-read h3::before{content:counter(stage) " ";color:var(--accent);margin-right:.4rem}.examples li{margin:.5em 0}.examples a{margin-left:.55rem;font-size:.85em}.atlasMenu{display:grid;grid-template-columns:1fr 1fr;gap:0 1.4rem}.atlasMenu button{text-align:left;border:0;border-top:1px solid var(--line);padding:1rem 0}.atlasMenu strong,.atlasMenu small{display:block}.atlasMenu strong{color:var(--accent)}.atlasFig{background:#eef3f1;margin:1em 0;padding:10px;text-align:center}.atlasFig svg{width:100%;max-width:510px;display:block;margin:auto;font-family:var(--sans)}.compound{overflow-wrap:anywhere}.tools button[aria-pressed=true]{background:var(--navy);color:white}.tools{align-items:center}details{margin:1em 0}@media(max-width:630px){.atlasMenu{grid-template-columns:1fr}.compound{font-size:1.25em}}</style><header class="mast"><h1>화학식으로 읽는 위험물</h1></header><main id="app"></main><script>
+const app=document.querySelector('#app'),classes=[{"id": 1, "name": "산화성 고체", "image": "fire", "picture": "고체 산화제 → 가까운 가연물의 연소 위험 증가", "core": "산화성은 다른 물질에서 전자를 빼앗는 성질입니다. 화재 관점에서는 주변 가연물이 더 쉽게 또는 더 격렬하게 탈 수 있어요. 제1류에서는 ‘고체’라는 말이 분류를 가르는 두 번째 단서입니다.", "materials": [["질산칼륨", "KNO₃", "K⁺ / NO₃⁻", "칼륨 이온 하나와 질산 이온 하나가 짝을 이뤄요. ₃은 바로 앞의 산소에만 붙어요.", "초석은 질산칼륨입니다. 질산 HNO₃는 액체 산화제예요."], ["과망가니즈산칼륨", "KMnO₄", "K⁺ / MnO₄⁻", "Mn은 망가니즈 한 원소예요. 짙은 보라색은 과망가니즈산 이온의 단서입니다.", "K만 보면 질산칼륨과 같아요. 뒤의 MnO₄를 확인하세요."], ["과산화나트륨", "Na₂O₂", "Na⁺ / O₂²⁻ / Na⁺", "나트륨 이온 두 개가 과산화 이온의 음전하 두 개와 균형을 이룹니다.", "Na는 제3류 금속이고 Na₂O₂는 제1류 산화성 고체예요."], ["질산나트륨", "NaNO₃", "Na⁺ / NO₃⁻", "Na는 나트륨, 그 뒤의 N은 질소입니다. 대문자에서 원소가 새로 시작해요.", "KNO₃와 질산 이온은 같고 양이온이 달라요."], ["브로민산칼륨", "KBrO₃", "K⁺ / BrO₃⁻", "Br은 브로민입니다. BrO₃ 전체가 하나의 음이온이에요.", "KNO₃의 N과 KBrO₃의 Br을 비교하세요. 복원본에서는 브롬산칼륨이라고도 씁니다."]], "quiz": "KNO₃와 HNO₃ 중 어떤 물질이 여기 들어갈까요?", "answer": "고체 염인 KNO₃입니다. HNO₃는 제6류의 액체 산화제 쪽이에요."}, {"id": 2, "name": "가연성 고체", "image": "split", "picture": "가연성 고체 → 물질 자신이 연료가 될 수 있음", "core": "가연성은 자신이 탈 수 있다는 뜻이에요. 제1류 고체와 제2류 고체를 가르는 질문은 ‘주변 물질의 연소를 돕나, 이 물질 자체가 타나?’예요.", "materials": [["적린", "P", "P—P—P—P", "인 원자가 이어진 고체입니다. P는 구성 원소를 표시해요. 그림은 연결된 구조의 일부예요.", "황린도 인으로 이루어졌지만 원자 배열이 달라 공기 중 거동이 달라요."], ["황", "S₈", "ringS", "일반적인 상온 황은 황 원자 여덟 개가 주름진 고리를 이룹니다. 그림은 위에서 본 단순화예요.", "황린의 ‘황’은 색을 가리켜요. 황린에 황 원소 S가 들어 있다는 뜻은 아닙니다."], ["마그네슘", "Mg", "metalMg", "Mg는 금속 원소 한 종류입니다. 고체 금속 안에서 원자들이 반복 배열돼요.", "법정 분류에서는 금속 이름과 함께 형태·입도 등 별표의 적용 범위를 봅니다."], ["철분", "Fe", "metalFe", "철을 가루 형태로 나타낸 품명이에요. 같은 질량이라도 잘게 나누면 노출되는 표면이 넓어져요.", "덩어리 철과 법령상 철분의 범위를 구분하세요. 원소 기호만으로 판정할 수 없어요."], ["알루미늄분", "Al", "metalAl", "Al은 알루미늄이에요. 금속분은 공기와 접하는 면이 넓어서 분진 화재 예방이 중요합니다.", "법령에서는 금속분에 해당하는지 형태와 제외 조건을 확인합니다. 철분은 별도 품명이에요."]], "quiz": "적린과 황린의 원소가 같으면 같은 유별일까요?", "answer": "아니요. 적린은 제2류, 황린은 제3류예요. 배열이 달라 위험을 일으키는 조건도 달라요."}, {"id": 3, "name": "자연발화성·금수성 물질", "image": "split", "picture": "공기에 닿는 경우 / 물기에 닿는 경우 → 각각 무엇을 막을까?", "core": "자연발화성은 외부 불꽃 없이도 공기 중에서 불이 붙을 수 있는 성질이에요. 금수성은 물과 접촉할 때 위험한 반응이 일어날 수 있다는 뜻입니다. 같은 제3류라도 두 특성 중 어느 쪽이 문제에 나왔는지 읽으세요.", "materials": [["칼륨", "K", "metalK", "K 한 글자가 금속 칼륨이에요. 물기 접촉에 따른 위험을 먼저 떠올리세요.", "KNO₃ 속 K⁺와 금속 K는 같은 원소이지만 전자를 가진 상태와 물성이 달라요."], ["나트륨", "Na", "metalNa", "Na의 두 글자는 한 원소를 뜻합니다. 금속 나트륨은 물기와의 접촉에 주의해야 해요.", "NaCl 속 나트륨은 이온입니다. 소금의 성질을 금속 나트륨에 적용하면 안 돼요."], ["황린", "P₄", "tetra", "인 원자 네 개가 삼각뿔의 네 꼭짓점에 있어요. 그림에서 원 네 개를 세어 보세요.", "적린과 같은 인이지만 황린은 공기 노출에 따른 자연발화가 핵심이에요."], ["탄화칼슘", "CaC₂", "Ca²⁺ / C₂²⁻", "Ca는 칼슘, C는 탄소예요. Ca 다음의 대문자 C부터 탄소 두 개가 시작됩니다.", "인화칼슘의 P와 탄화칼슘의 C를 구분하세요. 둘 다 물기 접촉을 피해야 합니다."], ["인화칼슘", "Ca₃P₂", "3Ca²⁺ / 2P³⁻", "칼슘 세 개와 인 두 개의 비입니다. 전하를 세면 +6과 −6으로 상쇄돼요.", "탄화칼슘과 달리 P가 들어 있어요. 물기 접촉에 따른 독성 가스 노출 위험도 고려하세요."]], "quiz": "칼륨과 황린이 모두 제3류라면 물기에 대한 문제도 같은 답일까요?", "answer": "아니요. 칼륨은 물기 접촉 위험, 황린은 공기 접촉 위험을 먼저 떠올리세요."}, {"id": 4, "name": "인화성 액체", "image": "tank", "picture": "액체 표면 → 증기 → 공기와 섞인 증기의 점화 위험", "core": "인화성 액체 문제에서는 액체 표면에서 나온 증기를 떠올리세요. 물과 섞이는지(수용성), 증기가 공기보다 무거운지(증기 비중), 어느 온도에서 점화될 수 있는지(인화점)는 각각 다른 질문입니다.", "materials": [["아세톤", "CH₃COCH₃", "ketone", "양쪽 CH₃ 사이에 산소와 이중결합한 탄소가 있어요. 이 가운데 부분이 케톤의 특징입니다.", "톨루엔과 같은 제1석유류지만 아세톤은 물과 잘 섞여요."], ["톨루엔", "C₆H₅CH₃", "benzMe", "육각 고리의 수소 하나 대신 메틸기 CH₃가 붙어 있어요. 탄소는 총 일곱 개입니다.", "벤젠은 곁가지가 없고 크실렌에는 메틸기가 두 개예요."], ["에탄올", "C₂H₅OH", "CH₃—CH₂—OH", "탄소 두 개 뒤에 –OH가 붙어요. 끝의 수소까지 세면 모두 여섯 개입니다.", "메탄올은 탄소 한 개, 에탄올은 두 개입니다. –OH는 공통이에요."], ["메탄올", "CH₃OH", "CH₃—OH", "탄소 한 개와 –OH가 연결돼요. 수소는 3+1=4개입니다.", "에탄올보다 탄소가 하나 적어요. 물질을 식별할 때 냄새나 맛에 의존하면 위험합니다."], ["벤젠", "C₆H₆", "benz", "그림의 꼭짓점 여섯 개가 각각 탄소예요. 각 탄소에 수소 한 개씩이 붙어 있습니다.", "톨루엔과 달리 고리에 메틸기가 없어요. 고리 안 원은 전자가 고리 전체에 퍼져 있음을 나타냅니다."]], "quiz": "아세톤과 톨루엔이 둘 다 인화성 액체면 둘 다 물에 잘 섞일까요?", "answer": "아니요. 아세톤은 잘 섞이고 톨루엔은 잘 섞이지 않아요."}, {"id": 5, "name": "자기반응성 물질", "image": "timeline", "picture": "물질 내부의 반응 위험 → 열·충격·마찰 예방", "core": "자기반응성은 물질 내부의 반응으로 열이 나고 위험이 커질 수 있는 성질이에요. 외부 공기를 차단하는 것만으로 안심할 수 없다는 점이 시험의 핵심입니다.", "materials": [["니트로셀룰로오스", "[C₆H₇O₂(OH)₃₋ₓ(ONO₂)ₓ]ₙ", "poly", "n은 기본 단위가 여러 번 반복된다는 뜻이고 x는 단위당 치환 정도를 나타내요. 한 가지 분자량으로 고정되지 않아요.", "이름에 니트로가 있지만 법정 품명은 질산에스테르류입니다. 열·충격 관리가 중요해요."], ["피크르산", "C₆H₃N₃O₇", "atoms", "분자 하나에서 탄소 6개, 수소 3개, 질소 3개, 산소 7개를 셉니다. 그림의 숫자는 질량이 아닌 원자 수예요.", "이름 끝의 ‘산’ 때문에 제6류로 고르기 쉬워요. 제5류 니트로화합물입니다."], ["니트로글리세린", "C₃H₅N₃O₉", "atoms", "탄소 3개와 수소 5개가 들어 있어요. 원소의 개수만으로는 결합 방식이 드러나지 않습니다.", "법정 품명은 질산에스테르류입니다. 이름 앞의 니트로만 보고 품명을 고르지 마세요."], ["히드록실아민", "NH₂OH", "H₂N—OH", "NH₂ 쪽 수소 두 개와 OH 쪽 수소 한 개를 더하면 총 세 개입니다.", "–OH가 보여도 알코올로 단정할 수 없어요. 이 식에서는 산소 옆에 질소가 있습니다."], ["과산화벤조일", "C₁₄H₁₀O₄", "atoms", "탄소·수소·산소로 이루어진 유기과산화물입니다. 열에 민감한 자기반응성 물질이라는 점을 먼저 기억하세요.", "과산화나트륨은 무기과산화물입니다. ‘과산화’라는 공통점만으로 유별을 고르면 틀리기 쉬워요."]], "quiz": "니트로셀룰로오스와 피크르산은 이름에 비슷한 단서가 있으니 같은 법정 품명일까요?", "answer": "둘 다 제5류지만 니트로셀룰로오스는 질산에스테르류, 피크르산은 니트로화합물입니다."}, {"id": 6, "name": "산화성 액체", "image": "tank", "picture": "액체 산화제 → 가연물·환원성 물질과의 접촉 예방", "core": "제1류와 제6류는 모두 산화성이 중요해요. 제1류가 산화성 고체라면 제6류는 산화성 액체예요. 제4류도 액체지만 제4류는 인화성이, 제6류는 산화성이 중심입니다.", "materials": [["질산", "HNO₃", "H—O—NO₂", "H 한 개, N 한 개, O 세 개입니다. 그림에서는 OH 쪽 산소 하나와 나머지 두 개를 따로 셉니다.", "질산칼륨 KNO₃과 비교하면 앞부분과 물질 상태가 달라요. 법정 적용에는 비중 조건도 확인합니다."], ["과산화수소", "H₂O₂", "H—O—O—H", "산소 원자 두 개가 직접 연결됩니다. 물 H–O–H와 비교하면 가운데 산소가 한 개 더 있어요.", "시판 희석 제품까지 모두 같은 법적 분류가 되는 것은 아니므로 농도 조건을 확인하세요."], ["과염소산", "HClO₄", "H—O—ClO₃", "Cl 두 글자가 염소 한 원소입니다. 앞쪽 O 한 개와 오른쪽 O 세 개를 합쳐 산소 네 개예요.", "HClO₂는 아염소산, HClO₃는 염소산, HClO₄는 과염소산입니다."], ["삼불화브로민", "BrF₃", "hal3", "가운데 Br 한 개에 F 세 개가 연결된 T자 모양이에요. 삼불화라는 말이 F의 개수입니다.", "산소가 없어도 할로젠간화합물이라는 품명으로 분류됩니다. 산소 개수만으로 산화성 여부를 판단할 수 없어요."], ["오불화브로민", "BrF₅", "hal5", "브로민을 중심으로 불소 네 개는 바닥의 네 방향, 한 개는 위쪽에 있어요. 사각뿔 모양을 단순화한 그림입니다.", "BrF₃와 BrF₅는 불소의 개수부터 달라요. Br은 브로민 한 원소예요."]], "quiz": "질산과 에탄올이 모두 액체라면 같은 유별일까요?", "answer": "아니요. 질산은 산화성 액체인 제6류, 에탄올은 인화성 액체인 제4류입니다."}];
+let selectedConcept=null;
+function el(tag,value,clas){const n=document.createElement(tag);if(value)n.textContent=value;if(clas)n.className=clas;return n}
+function button(t,fn){const b=el('button',t);b.type='button';b.onclick=fn;return b}
+function link(t,url){const a=el('a',t);a.href=url;a.target='_blank';a.rel='noopener';return a}
+function add(tag,t,c){const n=el(tag,t,c);app.append(n);return n}
+function tools(){return add('div','','tools')}
+let classNumber=null, materialIndex=0;
+function openClasses(n=1,i=0){classNumber=n;materialIndex=i;selectedConcept=null;draw();window.scrollTo(0,0)}
+function molecule(m){
+ const [name,formula,kind]=m;
+ let shapes='',legend='구조를 간단히 나타낸 그림';
+ const line=(x,y,u,v)=>shapes+='<line x1="'+x+'" y1="'+y+'" x2="'+u+'" y2="'+v+'" stroke="#507181" stroke-width="4"/>';
+ function atom(x,y,t,r=23){
+  const color=/^O|^OH/.test(t)?'#f4cac0':/^N|^H₂N/.test(t)?'#bfdbee':/^P/.test(t)?'#f0cc99':/^S/.test(t)?'#f6df83':/^F/.test(t)?'#b9e1cd':'#e0e7e9';
+  shapes+='<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="'+color+'" stroke="#355765" stroke-width="1.6"/><text x="'+x+'" y="'+(y+6)+'" text-anchor="middle" font-size="'+(t.length>4?15:18)+'" fill="#162e3e">'+t+'</text>';
+ }
+ const point=(i,count,x,y,r)=>[x+r*Math.cos(2*Math.PI*i/count),y+r*Math.sin(2*Math.PI*i/count)];
+ if(kind==='atoms'){
+  legend='분자 한 개의 원소별 원자 수 · 결합 구조 생략';
+  const chunks=formula.match(/[A-Z][a-z]?[₀-₉]*/g);
+  chunks.forEach((t,i)=>{const x=225+(i-(chunks.length-1)/2)*96;atom(x,67,t[0],27);shapes+='<text x="'+x+'" y="126" fill="#15364b" font-size="22" text-anchor="middle">'+t.slice(1).replace(/[₀-₉]/g,v=>'₀₁₂₃₄₅₆₇₈₉'.indexOf(v))+'개</text>'});
+ }else if(kind.startsWith('metal')){
+  legend='금속 원자의 반복 배열 예시 · 실제 결정 구조 생략';
+  for(let y=0;y<3;y++)for(let x=0;x<6;x++)atom(102+x*46+22*(y%2),39+y*42,kind.slice(5),21);
+ }else if(kind==='tetra'||kind==='ringS'||kind.startsWith('benz')){
+  const p=kind==='tetra'?[[220,22],[145,113],[296,113],[217,139]]:Array.from({length:kind==='ringS'?8:6},(_,i)=>point(i,kind==='ringS'?8:6,kind==='benzMe'?190:225,80,58));
+  p.forEach((v,i)=>line(...v,...p[(i+1)%p.length]));
+  if(kind==='tetra'){line(...p[0],...p[2]);line(...p[1],...p[3])}
+  if(kind.startsWith('benz')){
+   shapes+='<circle cx="'+(kind==='benzMe'?190:225)+'" cy="80" r="34" fill="none" stroke="#446c7b" stroke-width="3"/>';
+   if(kind==='benzMe'){line(248,80,328,80);atom(328,80,'CH₃',30)}
+  }else p.forEach(v=>atom(...v,kind==='ringS'?'S':'P',17));
+ }else if(kind==='ketone'){
+  line(120,110,330,110);line(221,110,221,31);line(229,110,229,31);
+  atom(120,110,'CH₃',31);atom(225,110,'C');atom(330,110,'CH₃',31);atom(225,31,'O');
+ }else if(kind.startsWith('hal')){
+  const pts=kind==='hal3'?[[125,80],[225,23],[225,137]]:[[225,23],[131,63],[319,63],[153,131],[297,131]];
+  pts.forEach(v=>line(225,82,...v));pts.forEach(v=>atom(...v,'F',19));atom(225,82,'Br');
+ }else if(kind==='poly'){
+  legend='고분자의 반복 단위 · n은 반복 횟수';
+  line(80,80,368,80);for(const x of [113,225,337])atom(x,80,'단위',34);
+  shapes+='<text x="386" y="103" font-size="22">n</text>';
+ }else{
+  const ion=kind.includes(' / '), parts=kind.split(ion?' / ':'—');
+  if(ion)legend='이온의 구성비 · 원의 크기는 실제 크기와 무관';
+  const gap=Math.min(140,340/(parts.length-1)),start=225-gap*(parts.length-1)/2;
+  if(!ion)line(start,80,450-start,80);
+  parts.forEach((t,i)=>atom(start+i*gap,80,t,ion?41:30));
+ }
+ const fig=el('figure','','atlasFig');
+ fig.innerHTML='<svg viewBox="0 0 450 164" role="img" aria-label="'+name+' '+legend+'">'+shapes+'</svg>';
+ fig.append(el('figcaption',legend,'meta'));return fig;
+}
+function atlasHome(){
+ add('h2','위험물 6개 류');
+ const grid=add('div','','atlasMenu');
+ for(const c of classes){
+  const b=button('',()=>openClasses(c.id));
+  b.append(el('strong','제'+c.id+'류  '+c.name),el('small',c.materials.map(m=>m[0]).join(' · ')));
+  grid.append(b);
+ }
+
+}
+const extraLessons={"질산칼륨": ["KNO₃에서 숫자 3이 질산 이온 세 개라는 뜻일까요?", "O에만 3이 붙어 있어 산소 세 개입니다. K와 N은 각각 한 개씩이에요. 전하가 +1과 −1인 이온을 하나씩 놓으면 전체는 중성이 됩니다."], "과망가니즈산칼륨": ["Mn을 M과 n으로 나누면 왜 틀릴까요?", "원소 기호는 대문자로 시작해요. Mn은 망가니즈 하나입니다. KMnO₄의 원소 종류는 K, Mn, O의 세 종류이고 구성 원자 수의 합은 6입니다."], "과산화나트륨": ["Na₂O₂를 NaO로 줄여도 될까요?", "가장 간단한 원자 수 비는 1대1입니다. 하지만 NaO로 쓰면 과산화 이온 O₂²⁻이 한 묶음이라는 정보가 사라져요. 과산화나트륨을 나타낼 때는 Na₂O₂를 씁니다."], "질산나트륨": ["NaNO₃에 질소 N이 두 개 있을까요?", "Na는 나트륨을 나타내는 한 기호입니다. 그다음 대문자 N만 질소예요. 따라서 나트륨 1, 질소 1, 산소 3의 비입니다."], "브로민산칼륨": ["KBr과 KBrO₃를 어떻게 구분할까요?", "KBr은 브로민화칼륨, KBrO₃는 브로민산칼륨이에요. 끝의 산소 세 개가 있느냐에 따라 음이온의 이름과 성질이 달라집니다."], "적린": ["그림에 P가 네 개 보이는데 왜 P₄라고 쓰지 않을까요?", "그림은 길게 이어진 배열의 일부를 잘라 보여줍니다. 네 개로 끝나는 분자를 뜻하지 않아요. 황린의 P₄는 분자 하나에 네 원자가 묶였다는 뜻이에요."], "황": ["황과 황린은 어느 기호에서 갈릴까요?", "황은 S, 황린은 P입니다. S₈의 8은 한 고리의 황 원자 수예요. 화학식에 S가 전혀 없는 황린을 황의 한 종류로 분류하면 틀립니다."], "마그네슘": ["Mg와 MgO에 모두 Mg가 있는데 무엇이 달라졌나요?", "Mg는 금속이고 MgO는 산화마그네슘이라는 화합물이에요. 산소가 붙어 다른 물질이 되었으므로 금속의 가연성을 그대로 옮겨 판단할 수 없습니다."], "철분": ["같은 철 1 kg이면 덩어리와 가루의 표면적도 같을까요?", "한 변이 2인 정육면체의 겉넓이는 24입니다. 한 변이 1인 작은 정육면체 8개의 겉넓이 합은 48이에요. 양이 같아도 공기와 맞닿는 면은 달라집니다."], "알루미늄분": ["Al과 AI는 같은 표기일까요?", "Al의 둘째 글자는 소문자 엘입니다. 원소 기호를 먼저 확인한 뒤, 지문이 판재를 뜻하는지 가루를 뜻하는지 살피세요. 형태가 달라지면 법정 범위도 다시 봐야 해요."], "칼륨": ["K와 K⁺의 작은 더하기는 무슨 뜻일까요?", "K⁺는 중성 원자보다 전자가 하나 적은 이온이에요. 이온의 +는 전하를 뜻합니다. KNO₃ 안의 칼륨도 이온 상태이므로 금속 칼륨의 접촉 위험을 그대로 적용할 수 없어요."], "나트륨": ["Na와 NaCl에서 이름 외에 무엇을 봐야 할까요?", "Na는 금속 원소 기호이고 NaCl은 나트륨 이온과 염화 이온의 구성비가 1대1인 화합물입니다. 처음 보는 물질도 식 전체를 확인한 뒤 분류하세요."], "황린": ["삼각뿔에서 선과 원은 각각 몇 개인가요?", "원은 4개이고 꼭짓점들을 잇는 모서리는 6개예요. 아래첨자는 원자 수이므로 P₄입니다. 선 여섯 개를 세어 P₆로 읽는 실수를 피하세요."], "탄화칼슘": ["CaC₂에서 칼슘도 두 개인가요?", "Ca에는 숫자가 없으므로 한 개입니다. 뒤의 C만 두 개예요. 그림의 Ca²⁺에서 위의 2는 전하 크기이고, 식의 C₂에서 아래 2는 원자 수입니다."], "인화칼슘": ["왜 Ca와 P를 3대2로 쓸까요?", "칼슘 이온의 전하 +2와 인화 이온의 전하 −3이 서로 상쇄돼야 해요. +2를 세 번, −3을 두 번 더하면 0입니다. 그래서 가장 작은 정수비는 3대2예요."], "아세톤": ["CH₃COCH₃에서 탄소가 몇 개인지 세어 볼까요?", "왼쪽 CH₃에 1개, 가운데 CO에 1개, 오른쪽 CH₃에 1개입니다. 수소는 3+3=6개라 C₃H₆O가 돼요. 가운데 C=O는 결합 위치까지 보여줍니다."], "톨루엔": ["벤젠에 CH₃가 붙는데 왜 수소가 아홉 개가 아닐까요?", "고리의 수소 하나를 메틸기가 대신합니다. 고리 쪽은 C₆H₅가 남고 여기에 CH₃를 더하면 C₇H₈입니다. 붙는 자리에서 빠지는 수소 한 개가 핵심이에요."], "에탄올": ["C₂H₅OH 1 mol의 질량은 얼마일까요?", "탄소 2×12=24, 수소 6×1=6, 산소 1×16=16을 합하면 약 46 g/mol입니다. 맨 끝 OH 속 수소까지 더했는지 확인하세요."], "메탄올": ["CH₃OH와 C₂H₅OH의 몰질량 차이는 왜 14일까요?", "탄소 한 개와 수소 두 개만큼 차이 납니다. 12+2=14 g/mol이에요. 메탄올은 약 32 g/mol이고 에탄올은 약 46 g/mol입니다."], "벤젠": ["고리 가운데 그린 원도 원자일까요?", "가운데 원은 고리에 퍼진 전자를 나타내는 표시입니다. 고리 꼭짓점 여섯 개가 탄소이고 각 자리에 수소가 하나씩 붙어요. 분자량은 약 78입니다."], "니트로셀룰로오스": ["고분자 식에서 n과 x는 각각 무엇일까요?", "n은 기본 단위가 몇 번 이어졌는지, x는 한 단위에서 평균적으로 얼마나 치환되었는지를 나타냅니다. 이 둘이 달라질 수 있어 한 가지 분자량을 외우는 방식으로는 설명이 부족해요."], "피크르산": ["N₃와 질소 3%는 같은 뜻인가요?", "아래 3은 질소 원자 세 개라는 뜻입니다. 질량 백분율은 세 질소 원자의 질량 합을 분자 전체 질량으로 나누어 구합니다. 개수와 무게를 구분하세요."], "니트로글리세린": ["분자식에 N과 O가 보이면 법정 품명도 바로 결정될까요?", "분자식은 원소의 수를 알려 주지만 연결 순서는 생략합니다. 품명을 가르는 데에는 결합 구조 정보가 필요해요. 이 물질은 질산에스테르류로 구분합니다."], "히드록실아민": ["NH₂OH와 CH₃OH를 구별하는 글자는 무엇일까요?", "왼쪽 첫 원소가 N인지 C인지 보세요. 히드록실아민의 OH는 질소에, 메탄올의 OH는 탄소에 연결됩니다. 끝 두 글자가 같아도 화합물의 종류는 달라요."], "과산화벤조일": ["O₄라는 표기만 보고 과산화물인지 알 수 있을까요?", "O₄는 산소 네 개라는 뜻뿐이에요. 과산화물이라는 이름에는 산소끼리 직접 연결된 부분이 있다는 구조 정보가 담겨요. 물질명과 구조를 함께 읽으세요."], "질산": ["HNO₃와 KNO₃에서 공통 부분만 보고 고르면 왜 틀릴까요?", "NO₃가 양쪽에 보이지만 H와 K가 달라요. 질산과 질산칼륨은 물질의 상태와 법정 품명이 다릅니다. 산화성이라는 단서 다음에는 액체인지 고체인지 확인하세요."], "과산화수소": ["H₂O₂와 2H₂O의 숫자 2는 어떻게 다른가요?", "H₂O₂는 한 분자 안에 수소 둘, 산소 둘입니다. 2H₂O는 물 분자 두 개라 수소 넷, 산소 둘이에요. 맨 앞 계수는 식 전체를 곱합니다."], "과염소산": ["HClO₄에서 소문자 l을 숫자 1로 읽으면 어떤 오류가 생길까요?", "Cl은 염소 한 원소입니다. H, Cl, O의 세 종류로 나누어 읽으세요. HClO₃와 비교하면 산소가 한 개 더 많아 이름도 달라집니다."], "삼불화브로민": ["BrF₃에서 가운데 원자까지 합하면 총 몇 개인가요?", "브로민 하나와 불소 세 개를 합해 네 개입니다. ‘삼’은 불소 개수만 알려 줍니다. 그림에는 가운데 Br과 그 주위 F를 따로 표시했어요."], "오불화브로민": ["BrF₅의 사각뿔 모양에서 불소는 어디에 있나요?", "밑면 네 꼭짓점과 위 꼭짓점에 하나씩 있어요. 중심의 Br까지 합하면 원자는 여섯 개입니다. 평면 그림에서 위아래 위치가 생략되는 점을 고려하세요."]};
+function classLesson(){
+ const c=classes[classNumber-1], m=c.materials[materialIndex];
+ const bar=tools();bar.append(button('전체 목차',()=>{classNumber=null;draw()}));
+ for(const g of classes){const b=button(g.id+'류',()=>openClasses(g.id));b.setAttribute('aria-pressed',String(g.id===c.id));bar.append(b)}
+ add('h2','제'+c.id+'류 · '+c.name);
+ add('p',c.core);
+ const tabs=tools();
+ c.materials.forEach((a,i)=>{const b=button(a[0],()=>openClasses(c.id,i));b.setAttribute('aria-pressed',String(i===materialIndex));tabs.append(b)});
+ add('h2',m[0]+'  '+m[1],'compound');
+ app.append(molecule(m));
+ add('h3','그림과 화학식 읽기');add('p',m[3]);add('h3','시험에서 구별하는 법');add('p',m[4],'memory');
+ const [prompt,why]=extraLessons[m[0]];
+ add('h3',prompt);add('p',why);
+ const test=add('details');test.append(el('summary','이 류의 확인 문제'),el('p',c.quiz),el('p',c.answer));
+ const bottom=tools();bottom.classList.add('controls');
+ const i=(c.id-1)*5+materialIndex;
+ for(const delta of [-1,1]){
+  const k=(i+delta+30)%30, g=classes[Math.floor(k/5)];
+  bottom.append(button((delta===1?'다음 · ':'이전 · ')+g.materials[k%5][0],()=>openClasses(g.id,k%5)));
+ }
+ app.append(link('법정 품명과 적용 범위 · 시행령 별표 1','https://www.law.go.kr/LSW/lsInfoP.do?lsId=009707'));
+}
+
+function draw(){
+ app.replaceChildren();
+ if(classNumber===null){
+  add('p','대표 물질 30개를 그림으로 비교합니다. 각 류를 고르면 물질별 화학식과 예제를 볼 수 있어요.');
+  atlasHome();
+  add('h3','화학식 읽는 순서');
+  add('p','먼저 대문자에서 끊어 읽으세요. Na는 한 원소, NO는 두 원소입니다. 아래의 작은 숫자는 바로 앞 원소의 수, 위의 +와 −는 전하를 뜻해요.');
+  add('p','입문용 개념 자료입니다. 법정 적용 범위는 별표의 비고와 물질별 농도·형태 조건을 함께 확인하세요.','meta');
+  app.append(link('국가법령정보센터 · 위험물안전관리법 시행령','https://www.law.go.kr/LSW/lsInfoP.do?lsId=009707'));
+ }else classLesson();
+}
+draw();
+</script></html>
